@@ -1,0 +1,50 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Gradio-specific files
+.gradio/
+*.log
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local config and secrets
+.env
+*.env
+config.json
+secrets.json
+
+# Log and temporary files
+*.log
+*.tmp
+*.bak
+
+# Databases (if any)
+*.sqlite3
+*.db
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# GrantCraft-specific (optional, add if needed)
+outputs/
+reports/
+*.pdf
